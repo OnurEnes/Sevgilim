@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeynep İçin</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(#1a1a1a, #2c2c2c);
+    color: white;
+    padding: 20px;
+}
+.container {
+    margin-top: 50px;
+}
+button {
+    padding: 12px 20px;
+    margin-top: 20px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.hidden { display: none; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title">Zeynep için bir şey hazırladım…</h1>
+<p id="text">Bu sadece bir mesaj değil. Küçük bir yolculuk.</p>
+<button onclick="nextStep()">Başla</button>
+
+</div>
+
+<script>
+let step = 0;
+
+function nextStep() {
+    step++;
+
+    if(step === 1){
+        document.getElementById("title").innerText = "Bir soru...";
+        document.getElementById("text").innerText = "İlk en çok güldüğümüz anı hatırlıyor musun?";
+    }
+
+    if(step === 2){
+        document.getElementById("title").innerText = "Şimdi biraz dürüstlük...";
+        document.getElementById("text").innerText = "Seni kırdım… ve bunun farkındayım.";
+    }
+
+    if(step === 3){
+        document.getElementById("title").innerText = "Gerçekler...";
+        document.getElementById("text").innerText = "Söylediğim şey doğru değildi ve seni üzmeye hakkım yoktu.";
+    }
+
+    if(step === 4){
+        document.getElementById("title").innerText = "Ama şunu bilmeni istiyorum...";
+        document.getElementById("text").innerText = "Seni kaybetmek istemeyecek kadar ciddiyim.";
+    }
+
+    if(step === 5){
+        document.getElementById("title").innerText = "Zeynep...";
+        document.getElementById("text").innerText = "Kalbini tekrar kazanmak için buradayım. Özür dilerim ❤️";
+        document.querySelector("button").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
